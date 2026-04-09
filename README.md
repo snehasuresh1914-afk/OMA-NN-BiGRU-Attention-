@@ -60,3 +60,9 @@ The datasets used in this project are not publicly available. They can be provid
 #Acknowledgement
 
 This implementation is adapted from the original OMA-NN-BiGRU model proposed by Cheng et al. The work extends the base framework by incorporating an attention mechanism and improving the optimization process using a two-stage OMA strategy.
+
+
+#Reference
+
+Cheng, M.-Y., Vu, Q.-T., & Gosal, F. E. (2025).
+Hybrid deep learning model for accurate cost and schedule estimation in construction projects using sequential and non-sequential data.
